@@ -1,0 +1,24 @@
+{
+  "exp_name": "galaxy_64_hq",
+  "config": {
+    "sol_per_pop": 60,
+    "num_parents_mating": 30,
+    "num_generations": 800,
+    "parent_selection_type": "rank",
+    "crossover_type": "two_points",
+    "mutation_type": "random",
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.2,
+    "mutation_percent_genes": 2,
+    "keep_parents": 4
+  },
+  "img_size": [
+    64,
+    64
+  ],
+  "num_genes": 12288,
+  "best_fitness": 0.010435939648557022,
+  "final_mse": 153.0560760498047,
+  "final_psnr": 26.282297858857262,
+  "elapsed_sec": 1009.398298740387
+}
